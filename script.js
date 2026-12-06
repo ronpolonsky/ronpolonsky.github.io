@@ -109,8 +109,8 @@
       });
       body.append(authors);
     }
-    if (paper.venue) body.append(el('p', 'meta', paper.venue));
-    if (paper.note) body.append(el('p', 'meta', paper.note));
+    const metadata = [paper.note, paper.venue].filter(Boolean).join(' · ');
+    if (metadata) body.append(el('p', 'meta', metadata));
     if (paper.description) body.append(el('p', '', paper.description));
     const links = el('div', 'pills');
     addLinks(links, paper.links);
