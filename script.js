@@ -38,7 +38,7 @@
         const linkSpecs = index === 0
           ? [{ phrase: 'Prof. Chelsea Finn', url: data.advisorUrl }]
           : index === 1
-            ? [{ phrase: 'swim', url: data.recordUrl }, { phrase: 'European Champion', url: data.europeanUrl }]
+            ? [{ phrase: 'competitive swimmer', url: data.recordUrl }, { phrase: 'European Champion', url: data.europeanUrl }]
             : [];
         const matches = linkSpecs
           .map(spec => ({ ...spec, index: spec.url ? paragraph.indexOf(spec.phrase) : -1 }))
